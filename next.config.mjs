@@ -6,7 +6,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: "/E-Commerce-Website",
+  basePath: "/E-Commerce",
 
   turbopack: {
     rules: {
