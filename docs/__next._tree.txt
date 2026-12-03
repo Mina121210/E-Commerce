@@ -1,0 +1,9 @@
+:HL["/E-Commerce-Website/_next/static/chunks/08_f_ri3p1vv5.css","style"]
+:HL["/images/file_00000000fe9081f48ee498c1e2613058.png","image"]
+:HL["/images/file_00000000fe7881f4a0a70b4f0b942221.png","image"]
+:HL["/images/file_000000004e908243a1a7a89191e114b6.png","image"]
+:HL["/images/file_00000000e68082109b47087120c494ba.png","image"]
+:HL["/images/file_00000000a5288210a98b91959ae8f8b1.png","image"]
+:HL["/images/file_000000001fbc8210ad58d1c2ded112ce.png","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"MWNVjjFky9vD7KPrMkLMk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
