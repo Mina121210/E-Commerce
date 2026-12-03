@@ -1,3 +1,4 @@
+
 name: Deploy Next.js to GitHub Pages
 
 on:
@@ -34,6 +35,10 @@ jobs:
 
       - name: Build Next.js project
         run: npm run build
+
+      - name: Fix image paths for GitHub Pages
+        run: |
+          find out -type f \( -name "*.html" -o -name "*.js" -o -name "*.css" -o -name "*.json" \) -exec perl -pi -e 's{(?<![A-Za-z0-9_-])/images/}{/E-Commerce/images/}g' {} +
 
       - name: Upload build artifact
         uses: actions/upload-pages-artifact@v3
