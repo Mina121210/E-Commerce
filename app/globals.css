@@ -419,7 +419,7 @@ button {
 }
 .footer-image {
   min-height: 135px;
-  background: url("/images/file_00000000dbd88210a842b92b47be3fe7_4926.png") center/cover no-repeat;
+  background: url("/images/file_00000000b57082439d3c708095f91087.png") center/cover no-repeat;
   -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
   mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
 }
