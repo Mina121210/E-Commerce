@@ -1,13 +1,6 @@
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: "export",
-  trailingSlash: true,
-  images: {
-    unoptimized: true,
-  },
-  basePath: "/E-Commerce",
-
   turbopack: {
     rules: {
       "*.css": {
@@ -19,3 +12,4 @@ const nextConfig = {
 };
 
 export default nextConfig;
+
