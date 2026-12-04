@@ -114,6 +114,7 @@ button {
   display: grid;
   place-items: center;
   font-size: 21px;
+  border:0;
 }
 .menu-button {
   display: none;
