@@ -1,3 +1,4 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -417,12 +418,6 @@ button {
 .socials {
   margin-top: 25px;
 }
-.footer-image {
-  min-height: 135px;
-  background: url("/images/file_00000000b57082439d3c708095f91087.png") center/cover no-repeat;
-  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
-  mask-image: linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
-}
 .copyright {
   border-top: 1px solid #ffffff22;
   padding: 15px 24px;
@@ -771,9 +766,7 @@ button {
     grid-template-columns: 1fr 1fr;
     padding: 24px 16px;
   }
-  .footer-image {
-    display: none;
-  }
+ 
   .cart-banner {
     min-height: 140px;
     padding: 16px;
@@ -1348,7 +1341,7 @@ button {
   border-radius: 15px;
   font-size: 17px;
   font-weight: 700;
-  transition: transform .2s,box-shadow .2s,background .2s;
+  transition: transform .2s,box-shadow .2s, all .2s;
 }
 .details-primary {
   border: 0;
@@ -1422,7 +1415,7 @@ button {
 .specs-grid {
   display: grid;
   grid-template-columns: repeat(3,minmax(0,1fr));
-  margin: 20px 0 0 22px;
+ 
   background: #fff;
   border: 1px solid #e5eaf5;
   border-radius: 16px;
@@ -1582,7 +1575,6 @@ button {
     line-height: 1.7;
   }
   .specs-grid {
-    margin-left: 17px;
     grid-template-columns: 1fr;
   }
   .spec-card {
@@ -3601,17 +3593,6 @@ button {
   border-color: #0875ef;
   transform: translateY(-3px);
 }
-.footer-image {
-  width: 100%;
-  min-height: 160px;
-  border: 0;
-  border-radius: 0;
-  background: linear-gradient(90deg, #071329 0%, #07132908 24%, #07132908 76%, #071329 100%),
-    linear-gradient(0deg, #071329 0%, #07132900 36%),
-    url("/images/file_00000000a6bc8210a118275951fb763f (1).png") center/cover no-repeat;
-  -webkit-mask-image: none;
-  mask-image: none;
-}
 .copyright {
   padding: 16px 4%;
   border-top: 1px solid #ffffff1c;
@@ -3621,11 +3602,6 @@ button {
 @media (max-width: 900px) {
   .footer-inner {
     grid-template-columns: 1.2fr 1fr 1fr;
-  }
-  .footer-image {
-    grid-column: 1 / -1;
-    min-height: 150px;
-    background-position: center 43%;
   }
 }
 @media (max-width: 600px) {
@@ -3658,11 +3634,6 @@ button {
   .socials .ui-icon {
     width: 29px;
     height: 29px;
-  }
-  .footer-image {
-    display: block;
-    grid-column: 1 / -1;
-    min-height: 135px;
   }
   .copyright {
     padding: 14px 18px;
@@ -3739,11 +3710,6 @@ button {
   border-color: #0875ef;
   transform: translateY(-3px);
 }
-.footer-image {
-  min-height: 150px;
-  width: 100%;
-  align-self: center;
-}
 .product-card-clickable {
   cursor: pointer;
   transition: transform .2s ease, box-shadow .2s ease;
@@ -3761,9 +3727,6 @@ button {
   }
   .footer-brand-column {
     grid-column: 1 / -1;
-  }
-  .footer-image {
-    display: none;
   }
 }
 @media (max-width: 600px) {
@@ -4161,10 +4124,6 @@ button {
   .footer-brand-column {
     grid-column: 1 / -1;
   }
-  .footer-image {
-    grid-column: 1 / -1;
-    min-height: 145px;
-  }
 }
 @media (max-width: 600px) {
   .header {
@@ -4186,9 +4145,6 @@ button {
   }
   .footer-brand-column, .footer-image {
     grid-column: 1 / -1;
-  }
-  .footer-image {
-    min-height: 130px;
   }
   .footer-text-link {
     font-size: 12px;
@@ -4381,22 +4337,9 @@ button {
   align-items: center;
   gap: 26px;
 }
-.footer-image {
-  display: block;
-  width: 100%;
-  min-height: 230px;
-  align-self: stretch;
-  background: url("/images/file_00000000a6bc8210a118275951fb763f (1).png") center / cover no-repeat;
-  -webkit-mask-image: radial-gradient(ellipse at center, #000 48%, rgba(0,0,0,.92) 66%, transparent 100%);
-  mask-image: radial-gradient(ellipse at center, #000 48%, rgba(0,0,0,.92) 66%, transparent 100%);
-}
 @media (max-width: 1050px) {
   .footer-inner {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .footer-image {
-    grid-column: 1 / -1;
-    min-height: 230px;
   }
 }
 @media (max-width: 600px) {
@@ -4410,9 +4353,6 @@ button {
     width: 38px;
     height: 38px;
   }
-  .footer-image {
-    min-height: 205px;
-  }
 }
 /* Fine tune benefit copy length and blend the footer image on every edge. */
 .benefit-grid .benefit-card small {
@@ -4420,24 +4360,10 @@ button {
   line-height: 1.5;
   max-width: 29ch;
 }
-.footer-image {
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 17%, #000 83%, transparent 100%),
-    linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%);
-  mask-image: linear-gradient(to bottom, transparent 0%, #000 17%, #000 83%, transparent 100%),
-    linear-gradient(to right, transparent 0%, #000 11%, #000 89%, transparent 100%);
-  -webkit-mask-composite: source-in;
-  mask-composite: intersect;
-}
 @media (max-width: 600px) {
   .benefit-grid .benefit-card small {
     font-size: 10px;
     line-height: 1.45;
-  }
-  .footer-image {
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%),
-      linear-gradient(to right, transparent 0%, #000 9%, #000 91%, transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%),
-      linear-gradient(to right, transparent 0%, #000 9%, #000 91%, transparent 100%);
   }
 }
 /* CreatorGear global dark theme: all routes share the same body class and palette. */
@@ -5191,4 +5117,37 @@ body.dark .contact-submit-button {
 body.dark .contact-feedback {
   background: #1b3553;
   color: #a9d0ff;
+}
+
+/* Footer image: visible at every breakpoint and softly blended on all four edges. */
+.footer-image {
+  display: block;
+  width: 100%;
+  min-height: 230px;
+  align-self: stretch;
+  background-image: url("/images/file_00000000a6bc8210a118275951fb763f_(1).png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  mask-image:
+    linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+@media (max-width: 1050px) {
+  .footer-image {
+    grid-column: 1 / -1;
+    min-height: 230px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-image {
+    min-height: 205px;
+  }
 }
